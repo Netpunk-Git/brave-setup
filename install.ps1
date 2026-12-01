@@ -5,7 +5,7 @@
   Google als Start- und Neuer-Tab-Seite fest.
 
   Aufruf (PowerShell als Administrator):
-    irm https://raw.githubusercontent.com/OWNER/brave-setup/main/install.ps1 | iex
+    irm https://raw.githubusercontent.com/Netpunk-Git/brave-setup/main/install.ps1 | iex
 
   Oder aus einem lokalen Klon:
     .\install.ps1
@@ -15,7 +15,7 @@
   Windows PowerShell 5.1 sie fehlerfrei liest.
 #>
 param(
-    [string]$Repo   = 'OWNER/brave-setup',
+    [string]$Repo   = 'Netpunk-Git/brave-setup',
     [string]$Branch = 'main',
     [switch]$ResetProfile
 )

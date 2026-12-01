@@ -7,13 +7,13 @@ Richtet Brave unter Windows mit einem Befehl so ein, wie ich ihn haben will.
 PowerShell **als Administrator** öffnen:
 
 ```powershell
-irm https://raw.githubusercontent.com/OWNER/brave-setup/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Netpunk-Git/brave-setup/main/install.ps1 | iex
 ```
 
 Auf einem PC, auf dem Brave schon benutzt wurde und alles frisch sein soll (das alte Profil wird gesichert, nicht gelöscht):
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/OWNER/brave-setup/main/install.ps1))) -ResetProfile
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Netpunk-Git/brave-setup/main/install.ps1))) -ResetProfile
 ```
 
 Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausführen.
