@@ -1,0 +1,57 @@
+# brave-setup
+
+Richtet Brave unter Windows mit einem Befehl so ein, wie ich ihn haben will.
+
+## Installation
+
+PowerShell **als Administrator** öffnen:
+
+```powershell
+irm https://raw.githubusercontent.com/OWNER/brave-setup/main/install.ps1 | iex
+```
+
+Auf einem PC, auf dem Brave schon benutzt wurde und alles frisch sein soll (das alte Profil wird gesichert, nicht gelöscht):
+
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/OWNER/brave-setup/main/install.ps1))) -ResetProfile
+```
+
+Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausführen.
+
+## Was passiert
+
+| Bereich | Einstellung |
+|---|---|
+| Installation | Brave über winget (systemweit) |
+| Erweiterungen (automatisch) | 1Password, BetterTTV, AdGuard AdBlocker, AdGuard Extra |
+| Startseite | Google beim Start, Home-Button zeigt Google |
+| Neuer Tab | Google, über die eigene Erweiterung `google-newtab` |
+| Theme | `Terminal Green`, schwarz mit Terminal-Grün |
+| Abgeschaltet | Rewards, Wallet, VPN, Leo (KI), News, Talk, Telemetrie, eingebauter Passwortspeicher |
+
+## Einmalig von Hand
+
+1. `brave://extensions` öffnen, **Entwicklermodus** einschalten.
+2. **Entpackte Erweiterung laden** und nacheinander auswählen (der Pfad liegt nach dem Skript in der Zwischenablage):
+   - `%LOCALAPPDATA%\BraveSetup\extensions\theme-terminal`
+   - `%LOCALAPPDATA%\BraveSetup\extensions\google-newtab`
+3. **Sync** unter `brave://settings/braveSync/setup`:
+   - Erstes Gerät: *Neue Sync-Kette starten*. Den 24-Wörter-Code in 1Password speichern.
+   - Jedes weitere Gerät: *Ich habe einen Sync-Code* und den Code eingeben.
+
+## Warum nicht alles automatisch?
+
+- **Startseite und neuer Tab:** Chromium beachtet die Richtlinien `HomepageLocation`, `RestoreOnStartupURLs` und `NewTabPageLocation` unter Windows nur auf Geräten in einer Domäne oder mit MDM. Deshalb nutzt das Skript `initial_preferences`, die bei einem frischen Profil greifen, und für den neuen Tab eine kleine eigene Erweiterung. Brave's Option „Neuer Tab zeigt Startseite“ funktioniert nicht zuverlässig.
+- **Theme und Neuer Tab:** Selbstgebaute Erweiterungen lassen sich auf privaten PCs nicht per Richtlinie installieren, nur Store-Erweiterungen.
+- **Sync:** Brave Sync hat kein Konto, sondern eine Sync-Kette mit einem Code. Die lässt sich nicht per Skript anlegen.
+
+Brave zeigt nach dem Setup „Wird von deiner Organisation verwaltet“ an. Das ist normal, sobald Richtlinien gesetzt sind. Kontrolle unter `brave://policy`.
+
+## Anpassen
+
+- Erweiterungen: Liste `$StoreExtensions` in `install.ps1` (ID aus der Web-Store-URL).
+- Richtlinien: Liste `$Policies` in `install.ps1`.
+- Farben: `extensions/theme-terminal/manifest.json`.
+- Startseite: `config/initial_preferences` und `extensions/google-newtab/newtab.js`.
+
+`install.ps1` bleibt bewusst ohne Umlaute, damit Windows PowerShell 5.1 es korrekt liest.

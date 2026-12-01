@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Terminal Green",
+  "version": "1.0.0",
+  "description": "Dunkles Theme im Kommandozeilen-Look",
+  "theme": {
+    "colors": {
+      "frame":                        [12, 12, 12],
+      "frame_inactive":               [18, 18, 18],
+      "frame_incognito":              [12, 12, 12],
+      "toolbar":                      [24, 24, 24],
+      "toolbar_text":                 [80, 250, 123],
+      "toolbar_button_icon":          [80, 250, 123],
+      "tab_text":                     [80, 250, 123],
+      "tab_background_text":          [40, 150, 75],
+      "tab_background_text_inactive": [40, 150, 75],
+      "bookmark_text":                [80, 250, 123],
+      "omnibox_background":           [12, 12, 12],
+      "omnibox_text":                 [80, 250, 123],
+      "ntp_background":               [12, 12, 12],
+      "ntp_text":                     [80, 250, 123],
+      "ntp_link":                     [80, 250, 123],
+      "ntp_header":                   [24, 24, 24],
+      "button_background":            [24, 24, 24]
+    }
+  }
+}
