@@ -88,6 +88,10 @@ if ($PSScriptRoot -and (Test-Path (Join-Path $PSScriptRoot 'config\initial_prefe
 $Home2 = Join-Path $env:LOCALAPPDATA 'BraveSetup'
 New-Item -ItemType Directory -Path $Home2 -Force | Out-Null
 Copy-Item -Path (Join-Path $Src 'extensions') -Destination $Home2 -Recurse -Force
+# Kopien des Themes (theme-terminal-2 usw.) mit aktualisieren. Die entstehen,
+# wenn Brave das Theme nach einer Farbauswahl nicht mehr aus dem alten Ordner annimmt.
+Get-ChildItem (Join-Path $Home2 'extensions') -Directory -Filter 'theme-terminal-*' -ErrorAction SilentlyContinue |
+    ForEach-Object { Copy-Item (Join-Path $Home2 'extensions\theme-terminal\*') $_.FullName -Recurse -Force }
 Say "Theme und Neuer-Tab-Erweiterung liegen in $Home2\extensions"
 
 # --- 2. Profil vorbereiten --------------------------------------------

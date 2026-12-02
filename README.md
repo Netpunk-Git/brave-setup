@@ -55,3 +55,13 @@ Brave zeigt nach dem Setup „Wird von deiner Organisation verwaltet“ an. Das 
 - Startseite: `config/initial_preferences` und `extensions/google-newtab/newtab.js`.
 
 `install.ps1` bleibt bewusst ohne Umlaute, damit Windows PowerShell 5.1 es korrekt liest.
+
+## Theme verschwunden?
+
+Wählt man in Brave unter Darstellung → Design eine Farbe (oder übernimmt Brave beim Anmelden eine), ersetzt das das Theme. Aus demselben Ordner nimmt Brave es danach nicht mehr an, weil es die Erweiterung wiedererkennt. Lösung: den Ordner unter neuem Namen kopieren und diesen laden.
+
+```powershell
+Copy-Item "$env:LOCALAPPDATA\BraveSetup\extensions\theme-terminal" "$env:LOCALAPPDATA\BraveSetup\extensions\theme-terminal-2" -Recurse
+```
+
+Dann unter `brave://extensions` → **Entpackte Erweiterung laden** → `theme-terminal-2`. Das Setup-Skript aktualisiert solche Kopien bei jedem Lauf automatisch mit.
