@@ -6,7 +6,9 @@
   },
   "session": {
     "restore_on_startup": 4,
-    "startup_urls": [ "https://www.google.com" ]
+    "startup_urls": [
+      "https://www.google.com"
+    ]
   },
   "distribution": {
     "skip_first_run_ui": true,
@@ -15,5 +17,8 @@
     "import_bookmarks": false,
     "import_history": false,
     "import_search_engine": false
+  },
+  "bookmark_bar": {
+    "show_on_all_tabs": true
   }
 }

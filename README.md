@@ -25,6 +25,7 @@ Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausfüh
 | Installation | Brave über winget (systemweit) |
 | Erweiterungen (automatisch) | 1Password, BetterTTV, AdGuard AdBlocker, AdGuard Extra |
 | Startseite | Google beim Start, Home-Button zeigt Google |
+| Lesezeichenleiste | Immer sichtbar (gilt für ein frisches Profil, sonst Darstellung → Lesezeichenleiste → Immer anzeigen) |
 | Neuer Tab | Google, über die eigene Erweiterung `google-newtab` |
 | Theme | `Terminal Green`, schwarz mit Terminal-Grün |
 | Abgeschaltet | Rewards, Wallet, VPN, Leo (KI), News, Talk, Telemetrie, eingebauter Passwortspeicher |
