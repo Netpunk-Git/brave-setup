@@ -21,7 +21,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$Version = '1.0.0'
+$Version = '1.1.0'
 
 function Say ($m) { Write-Host "  > $m" -ForegroundColor Green }
 function Warn($m) { Write-Host "  ! $m" -ForegroundColor Yellow }
@@ -168,14 +168,15 @@ foreach ($name in $StoreExtensions.Keys) {
 
 # --- 6. Fertig ---------------------------------------------------------
 Step 'Fertig'
-Write-Host "  Einmalig von Hand (ca. 1 Minute):" -ForegroundColor Green
-Write-Host "   1. Brave starten -> brave://extensions -> 'Entwicklermodus' an" -ForegroundColor Green
-Write-Host "   2. 'Entpackte Erweiterung laden' und nacheinander waehlen:" -ForegroundColor Green
-Write-Host "        $Home2\extensions\theme-terminal" -ForegroundColor Green
-Write-Host "        $Home2\extensions\google-newtab" -ForegroundColor Green
-Write-Host "   3. Sync: brave://settings/braveSync/setup" -ForegroundColor Green
+Write-Host "  Einmalig von Hand (Reihenfolge einhalten, erst Sync, dann Theme):" -ForegroundColor Green
+Write-Host "   1. Sync: brave://settings/braveSync/setup" -ForegroundColor Green
 Write-Host "        Erstes Geraet: 'Neue Sync-Kette starten', Code in 1Password speichern" -ForegroundColor Green
 Write-Host "        Weitere Geraete: 'Ich habe einen Sync-Code'" -ForegroundColor Green
+Write-Host "   2. brave://extensions -> 'Entwicklermodus' an" -ForegroundColor Green
+Write-Host "   3. 'Entpackte Erweiterung laden' und nacheinander waehlen:" -ForegroundColor Green
+Write-Host "        $Home2\extensions\theme-terminal" -ForegroundColor Green
+Write-Host "        $Home2\extensions\google-newtab" -ForegroundColor Green
+Write-Host "   4. brave://settings/appearance -> 'Abgerundete Ecken' an" -ForegroundColor Green
 Write-Host ""
 Write-Host "  Kontrolle: brave://policy" -ForegroundColor Green
 Write-Host ""

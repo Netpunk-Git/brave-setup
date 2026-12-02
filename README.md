@@ -27,18 +27,21 @@ Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausfüh
 | Startseite | Google beim Start, Home-Button zeigt Google |
 | Lesezeichenleiste | Immer sichtbar (gilt für ein frisches Profil, sonst Darstellung → Lesezeichenleiste → Immer anzeigen) |
 | Neuer Tab | Google, über die eigene Erweiterung `google-newtab` |
-| Theme | `Terminal Green`, schwarz mit Terminal-Grün |
+| Theme | `Terminal Green` im Firefox-Stil: graue Tableiste, dunkle Symbolleiste, grauweiße Lesezeichen, grüne Adresse, aktiver Tab in Bernstein |
 | Abgeschaltet | Rewards, Wallet, VPN, Leo (KI), News, Talk, Telemetrie, eingebauter Passwortspeicher |
 
 ## Einmalig von Hand
 
-1. `brave://extensions` öffnen, **Entwicklermodus** einschalten.
-2. **Entpackte Erweiterung laden** und nacheinander auswählen (der Pfad liegt nach dem Skript in der Zwischenablage):
-   - `%LOCALAPPDATA%\BraveSetup\extensions\theme-terminal`
-   - `%LOCALAPPDATA%\BraveSetup\extensions\google-newtab`
-3. **Sync** unter `brave://settings/braveSync/setup`:
+Reihenfolge einhalten: erst Sync, dann das Theme. Beim Anmelden bzw. Synchronisieren setzt Brave die Darstellung zurück und würde ein vorher geladenes Theme ersetzen.
+
+1. **Sync** unter `brave://settings/braveSync/setup`:
    - Erstes Gerät: *Neue Sync-Kette starten*. Den 24-Wörter-Code in 1Password speichern.
    - Jedes weitere Gerät: *Ich habe einen Sync-Code* und den Code eingeben.
+2. `brave://extensions` öffnen, **Entwicklermodus** einschalten.
+3. **Entpackte Erweiterung laden** und nacheinander auswählen (der Pfad liegt nach dem Skript in der Zwischenablage):
+   - `%LOCALAPPDATA%\BraveSetup\extensions\theme-terminal`
+   - `%LOCALAPPDATA%\BraveSetup\extensions\google-newtab`
+4. `brave://settings/appearance` → **Abgerundete Ecken in Hauptelementen anzeigen** einschalten.
 
 ## Warum nicht alles automatisch?
 
