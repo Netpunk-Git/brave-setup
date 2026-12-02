@@ -66,3 +66,7 @@ Copy-Item "$env:LOCALAPPDATA\BraveSetup\extensions\theme-terminal" "$env:LOCALAP
 ```
 
 Dann unter `brave://extensions` → **Entpackte Erweiterung laden** → `theme-terminal-2`. Das Setup-Skript aktualisiert solche Kopien bei jedem Lauf automatisch mit.
+
+## Theme aktualisieren
+
+Themes erscheinen nicht in der Liste unter `brave://extensions`, es gibt dort also keinen Neuladen-Knopf. Nach einer Farbänderung: Setup-Skript ausführen, dann unter `brave://extensions` → **Entpackte Erweiterung laden** denselben Ordner nochmal wählen, aus dem das Theme gerade geladen ist (z.B. `theme-terminal-2`).
