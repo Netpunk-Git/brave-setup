@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Terminal Green",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Dunkles Theme im Kommandozeilen-Look, aktiver Tab in Bernstein",
   "theme": {
     "colors": {
@@ -21,9 +21,9 @@
         12
       ],
       "toolbar": [
-        15,
-        42,
-        24
+        28,
+        28,
+        28
       ],
       "toolbar_text": [
         80,
@@ -81,14 +81,14 @@
         123
       ],
       "ntp_header": [
-        15,
-        42,
-        24
+        28,
+        28,
+        28
       ],
       "button_background": [
-        15,
-        42,
-        24
+        28,
+        28,
+        28
       ]
     }
   }
