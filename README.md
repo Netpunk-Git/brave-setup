@@ -79,4 +79,4 @@ Themes erscheinen nicht in der Liste unter `brave://extensions`, es gibt dort al
 
 ## Google-Erweiterung aktualisieren
 
-`google-newtab` erscheint unter `brave://extensions` als „Google New Tab + Terminal“. Nach einer Änderung: Setup-Skript ausführen, dann bei der Erweiterung auf den runden Pfeil (**Neu laden**) klicken und offene Google-Tabs neu laden. Die Farben stehen in `extensions/google-newtab/terminal.css` (Google) , `reddit.css` (Reddit) und `global.css` (alle Seiten).
+`google-newtab` erscheint unter `brave://extensions` als „Google New Tab + Terminal“. Nach einer Änderung: Setup-Skript ausführen, dann bei der Erweiterung auf den runden Pfeil (**Neu laden**) klicken und offene Google-Tabs neu laden. Die Farben stehen in `extensions/google-newtab/terminal.css` (Google), `reddit.css` (Reddit) und `global.css` (alle Seiten).
