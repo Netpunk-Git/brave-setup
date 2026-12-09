@@ -29,6 +29,7 @@ Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausfüh
 | Neuer Tab | Google, über die eigene Erweiterung `google-newtab` |
 | Google im Terminal-Look | Suchfeld mit `>`-Prompt, grünem Monospace-Text und grünem Rahmen; Ergebnis-URLs grün in Monospace (ebenfalls `google-newtab`) |
 | Terminal-Akzente überall | Grüner Cursor in Textfeldern, Markierung in Bernstein, Inline-Code als dunkler Chip mit grüner Monospace-Schrift, dunkle schmale Scrollbalken (ebenfalls `google-newtab`, Datei `global.css`) |
+| Reddit im Terminal-Look | Subreddit grün, Username Bernstein, Meta-Zeile in Monospace, Titel hellgrau, Links im Text grün (Datei `reddit.css`, für Reddit im Dark Mode) |
 | Theme | `Terminal Green` im Firefox-Stil: graue Tableiste, dunkle Symbolleiste, grauweiße Lesezeichen, grüne Adresse, aktiver Tab in Bernstein |
 | Abgeschaltet | Rewards, Wallet, VPN, Leo (KI), News, Talk, Telemetrie, eingebauter Passwortspeicher |
 
@@ -78,4 +79,4 @@ Themes erscheinen nicht in der Liste unter `brave://extensions`, es gibt dort al
 
 ## Google-Erweiterung aktualisieren
 
-`google-newtab` erscheint unter `brave://extensions` als „Google New Tab + Terminal“. Nach einer Änderung: Setup-Skript ausführen, dann bei der Erweiterung auf den runden Pfeil (**Neu laden**) klicken und offene Google-Tabs neu laden. Die Farben stehen in `extensions/google-newtab/terminal.css` (Google) und `global.css` (alle Seiten).
+`google-newtab` erscheint unter `brave://extensions` als „Google New Tab + Terminal“. Nach einer Änderung: Setup-Skript ausführen, dann bei der Erweiterung auf den runden Pfeil (**Neu laden**) klicken und offene Google-Tabs neu laden. Die Farben stehen in `extensions/google-newtab/terminal.css` (Google) , `reddit.css` (Reddit) und `global.css` (alle Seiten).

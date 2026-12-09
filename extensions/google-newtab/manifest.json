@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Google New Tab + Terminal",
-  "version": "1.2.0",
-  "description": "Neue Tabs oeffnen google.com; Terminal-Look fuer Google und dezente Terminal-Akzente auf allen Seiten",
+  "version": "1.3.0",
+  "description": "Neue Tabs oeffnen google.com; Terminal-Look fuer Google und Reddit, dezente Terminal-Akzente auf allen Seiten",
   "chrome_url_overrides": {
     "newtab": "newtab.html"
   },
@@ -29,6 +29,15 @@
         "terminal.js"
       ],
       "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.reddit.com/*"
+      ],
+      "css": [
+        "reddit.css"
+      ],
+      "run_at": "document_start"
     }
   ]
 }

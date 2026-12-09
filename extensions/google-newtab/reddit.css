@@ -1,0 +1,44 @@
+/* Reddit (neues Design, Dark Mode) im Terminal-Look
+   Reddit kapselt viele Teile in Shadow DOM. Erreichbar sind die "slots"
+   (Titel, Meta-Zeile, Text), und vererbte Eigenschaften wie Farbe und
+   Schrift wirken auch in die gekapselten Teile hinein. */
+
+/* Meta-Zeile von Posts und Kommentaren: Monospace, gedaempftes Grau */
+[slot="credit-bar"],
+[slot="commentMeta"],
+[slot="credit-bar"] faceplate-timeago,
+[slot="commentMeta"] faceplate-timeago {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  color: #8a949b !important;
+}
+
+/* Subreddit: gruen */
+[slot="credit-bar"] a[href^="/r/"],
+[slot="credit-bar"] a[href^="/r/"] * {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  color: #89ffa3 !important;
+}
+
+/* Username: Bernstein */
+[slot="credit-bar"] a[href^="/user/"],
+[slot="credit-bar"] a[href^="/user/"] *,
+[slot="commentMeta"] a[href^="/user/"],
+[slot="commentMeta"] a[href^="/user/"] * {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  color: #ffb000 !important;
+}
+
+/* Post-Titel: hellgrau statt reinweiss (im Feed und auf der Post-Seite) */
+a[slot="title"],
+h1[slot="title"],
+[id^="post-title-"] {
+  color: #d4d4d4 !important;
+}
+
+/* Links im Text von Posts und Kommentaren: gruen, gepunktet unterstrichen */
+[slot="text-body"] a,
+[slot="comment"] a,
+[id$="-post-rtjson-content"] a {
+  color: #89ffa3 !important;
+  text-decoration: underline dotted !important;
+}
