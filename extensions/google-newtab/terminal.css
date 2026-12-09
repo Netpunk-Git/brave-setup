@@ -1,0 +1,32 @@
+/* Google im Terminal-Look: Suchfeld und URL-Zeilen der Ergebnisse */
+
+/* Suchfeld: gruener Monospace-Text, gruener Cursor, Bernstein-Prompt ">" */
+textarea[name="q"],
+input[name="q"] {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  color: #89ffa3 !important;
+  caret-color: #89ffa3 !important;
+  caret-shape: block;
+  padding-left: 22px !important;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='20'><text x='0' y='15' font-family='Consolas,monospace' font-size='16' fill='%23ffb000'>&gt;</text></svg>") !important;
+  background-repeat: no-repeat !important;
+  background-position: 2px center !important;
+}
+
+/* Rahmen um das Suchfeld (Klasse setzt terminal.js) */
+.gt-box {
+  border: 1px solid #3d8f55 !important;
+  box-shadow: none !important;
+}
+.gt-box:focus-within,
+.gt-box:hover {
+  border-color: #5fcf7d !important;
+}
+
+/* Suchergebnisse: URL-Zeilen gruen in Monospace, Titel bleiben normal */
+#rso cite,
+#rso cite span,
+#botstuff cite {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  color: #5fcf7d !important;
+}

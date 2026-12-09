@@ -27,6 +27,7 @@ Das Skript ist idempotent, du kannst es nach jedem Update einfach erneut ausfüh
 | Startseite | Google beim Start, Home-Button zeigt Google |
 | Lesezeichenleiste | Immer sichtbar (gilt für ein frisches Profil, sonst Darstellung → Lesezeichenleiste → Immer anzeigen) |
 | Neuer Tab | Google, über die eigene Erweiterung `google-newtab` |
+| Google im Terminal-Look | Suchfeld mit `>`-Prompt, grünem Monospace-Text und grünem Rahmen; Ergebnis-URLs grün in Monospace (ebenfalls `google-newtab`) |
 | Theme | `Terminal Green` im Firefox-Stil: graue Tableiste, dunkle Symbolleiste, grauweiße Lesezeichen, grüne Adresse, aktiver Tab in Bernstein |
 | Abgeschaltet | Rewards, Wallet, VPN, Leo (KI), News, Talk, Telemetrie, eingebauter Passwortspeicher |
 
@@ -73,3 +74,7 @@ Dann unter `brave://extensions` → **Entpackte Erweiterung laden** → `theme-t
 ## Theme aktualisieren
 
 Themes erscheinen nicht in der Liste unter `brave://extensions`, es gibt dort also keinen Neuladen-Knopf. Nach einer Farbänderung: Setup-Skript ausführen, dann unter `brave://extensions` → **Entpackte Erweiterung laden** denselben Ordner nochmal wählen, aus dem das Theme gerade geladen ist (z.B. `theme-terminal-2`).
+
+## Google-Erweiterung aktualisieren
+
+`google-newtab` erscheint unter `brave://extensions` als „Google New Tab + Terminal“. Nach einer Änderung: Setup-Skript ausführen, dann bei der Erweiterung auf den runden Pfeil (**Neu laden**) klicken und offene Google-Tabs neu laden. Die Farben stehen in `extensions/google-newtab/terminal.css`.
